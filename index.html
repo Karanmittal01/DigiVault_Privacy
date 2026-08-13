@@ -1,1 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigiVault — Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f6fb; --surface: #fff; --text: #141a2a; --muted: #5b6472;
+    --line: #e4e8f0; --accent: #0b57d0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1116; --surface: #171b22; --text: #f2f4f8; --muted: #9aa4b2;
+      --line: #2a303b; --accent: #5b9dff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 64px; background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .card {
+    background: var(--surface); border-radius: 18px; padding: 28px 24px;
+    box-shadow: 0 4px 20px rgba(11,27,58,.07);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 11px; background: var(--accent);
+    display: flex; align-items: center; justify-content: center; flex: none;
+  }
+  .mark svg { width: 22px; height: 22px; fill: #fff; }
+  h1 { font-size: 1.55rem; margin: 0; letter-spacing: -.01em; }
+  .updated { color: var(--muted); font-size: .85rem; margin: 0 0 28px; }
+  h2 { font-size: 1.12rem; margin: 34px 0 10px; letter-spacing: -.01em; }
+  h3 { font-size: .98rem; margin: 24px 0 6px; }
+  p, li { color: var(--text); }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+  strong { font-weight: 650; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+  .lede {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border-radius: 12px; padding: 16px 18px; margin: 0 0 8px;
+  }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 28px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .92rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4Zm-1.2 15.2-3.5-3.5 1.4-1.4 2.1 2.1 5-5 1.4 1.4-6.4 6.4Z"/></svg>
+      </span>
+      <h1>DigiVault — Privacy Policy</h1>
+    </div>
+    <p class="updated">Last updated: 13 August 2026</p>
 
+    <p class="lede">
+      DigiVault is a personal document wallet for you and your family. It is built so that your
+      documents stay on your phone. This policy explains exactly what that means, and the few cases
+      where something leaves the device — every one of which you switch on yourself.
+    </p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li><strong>We collect nothing.</strong> The developer of DigiVault operates no servers, has no
+        account system, and receives no data about you or your documents. There is no analytics, no
+        advertising, and no tracking of any kind.</li>
+      <li><strong>Your documents live on your phone</strong>, in DigiVault's own private storage, in a
+        folder no other app can read.</li>
+      <li>Three features can send data off the device. <strong>All three are off until you set them
+        up</strong>, and each is described below.</li>
+    </ul>
+
+    <h2>What DigiVault stores, and where</h2>
+    <p>Everything you add — scans, PDFs, names, numbers, dates, notes, family members, vehicles,
+      folders — is written to the app's private storage on your device. It is not uploaded anywhere as
+      part of normal use.</p>
+    <p>If you turn on the app lock, your PIN is stored in the Android keystore, not in the app's own
+      files.</p>
+    <p>Uninstalling DigiVault deletes all of it. Please export a backup first if you want to keep it.</p>
+
+    <h2>The three things that can leave your phone</h2>
+
+    <h3>1. Reading documents (OCR) — off by default</h3>
+    <p>If you turn this on in <strong>Settings → Reading documents</strong>, the image of the document
+      you are adding is sent to the provider you choose, using <strong>an API key you supply
+      yourself</strong>:</p>
+    <ul>
+      <li><strong>Google Gemini</strong> — see <a href="https://policies.google.com/privacy">Google's privacy policy</a></li>
+      <li><strong>OCR.space</strong> — see <a href="https://ocr.space/privacypolicy">their privacy policy</a></li>
+    </ul>
+    <p>The image is sent only at the moment you add a document and ask for it to be read. Nothing is
+      sent in the background. Your relationship for this data is with that provider, under your own
+      account.</p>
+
+    <h3>2. Ask your wallet — off by default</h3>
+    <p>Also requires your own Google Gemini API key. When you ask a question, DigiVault sends
+      <strong>a text summary of your wallet — never an image</strong>. Before it is sent:</p>
+    <ul>
+      <li>CVVs are removed entirely.</li>
+      <li>Card, Aadhaar, PAN, passport and voter numbers are cut to their last four digits.</li>
+    </ul>
+    <p>The screen shows you exactly what would be sent, in full, before you ask anything.</p>
+
+    <h3>3. Cloud backup — off by default</h3>
+    <p>If you set up cloud backup, DigiVault uploads your documents and their files to
+      <strong>a Supabase project you create and control</strong>. The developer has no access to it.</p>
+    <p>If you set a backup passphrase, everything is encrypted on your device before it is uploaded,
+      and the server only ever holds ciphertext. Without the passphrase the backup cannot be read —
+      including by you, so keep it somewhere safe.</p>
+    <p>Automatic backup, when enabled, runs about once a day and only over Wi-Fi.</p>
+
+    <h2>Sharing a document</h2>
+    <p>When you share or download a document, Android hands the file to whichever app you pick. What
+      happens to it then is governed by that app. DigiVault keeps a local record of what you shared and
+      when, so you can answer "who did I give this to?". That record never leaves your phone.</p>
+
+    <h2>Permissions, and why</h2>
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr><td>Camera</td><td>To photograph or scan a document. Only when you tap to do so.</td></tr>
+      <tr><td>Notifications</td><td>To remind you before something expires. Scheduled on the device; nothing is sent to a server.</td></tr>
+      <tr><td>Photos / files</td><td>To let you pick an existing scan or PDF. DigiVault only receives the files you choose.</td></tr>
+    </table>
+    <p>DigiVault does not request microphone, location, contacts, or "display over other apps" access.</p>
+
+    <h2>Children</h2>
+    <p>DigiVault is not directed at children. You may store a child's documents in it, as a parent
+      would in a drawer at home; that data is handled exactly like everything else described here.</p>
+
+    <h2>Your control</h2>
+    <ul>
+      <li>Every feature that sends data can be turned off in Settings, and each keeps working as a
+        local-only app when off.</li>
+      <li><strong>Settings → Export to a file</strong> gives you everything in one file, at any time.</li>
+      <li>Deleting a document moves it to Recently Deleted for 30 days, then removes it and its files
+        for good.</li>
+      <li>Uninstalling the app removes all local data.</li>
+    </ul>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the date at the top changes with it, and the new version is published at
+      the same address.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:advshivkaushik@gmail.com">advshivkaushik@gmail.com</a></p>
+  </div>
+  <footer>DigiVault · Family document wallet</footer>
+</main>
+</body>
+</html>
