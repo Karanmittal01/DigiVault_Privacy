@@ -61,7 +61,7 @@
       </span>
       <h1>DigiVault — Privacy Policy</h1>
     </div>
-    <p class="updated">Last updated: 13 August 2026</p>
+    <p class="updated">Last updated: 15 August 2026</p>
 
     <p class="lede">
       DigiVault is a personal document wallet for you and your family. It is built so that your
@@ -71,13 +71,15 @@
 
     <h2>The short version</h2>
     <ul>
-      <li><strong>We collect nothing.</strong> The developer of DigiVault operates no servers, has no
-        account system, and receives no data about you or your documents. There is no analytics, no
-        advertising, and no tracking of any kind.</li>
       <li><strong>Your documents live on your phone</strong>, in DigiVault's own private storage, in a
-        folder no other app can read.</li>
-      <li>Three features can send data off the device. <strong>All three are off until you set them
-        up</strong>, and each is described below.</li>
+        folder no other app can read. Using the app normally sends nothing anywhere.</li>
+      <li><strong>There is no analytics, no advertising and no tracking</strong>, anywhere in the app.
+        Nothing is collected in the background, ever.</li>
+      <li>Three features can send data off the device. <strong>All three are off until you turn them
+        on</strong>, and each is described below.</li>
+      <li>One of those three — <strong>cloud backup</strong> — uses a server the developer runs, and
+        needs your email address to sign you in. If you turn it on, read that section; it is the only
+        part of DigiVault where the developer holds anything of yours.</li>
     </ul>
 
     <h2>What DigiVault stores, and where</h2>
@@ -112,12 +114,44 @@
     <p>The screen shows you exactly what would be sent, in full, before you ask anything.</p>
 
     <h3>3. Cloud backup — off by default</h3>
-    <p>If you set up cloud backup, DigiVault uploads your documents and their files to
-      <strong>a Supabase project you create and control</strong>. The developer has no access to it.</p>
-    <p>If you set a backup passphrase, everything is encrypted on your device before it is uploaded,
-      and the server only ever holds ciphertext. Without the passphrase the backup cannot be read —
-      including by you, so keep it somewhere safe.</p>
-    <p>Automatic backup, when enabled, runs about once a day and only over Wi-Fi.</p>
+    <p>This is the one part of DigiVault that involves a server, and it is worth reading carefully
+      before you switch it on.</p>
+    <p><strong>Where it goes.</strong> Backups are uploaded to a
+      <a href="https://supabase.com">Supabase</a> project <strong>operated by the developer of
+      DigiVault</strong>, hosted on Supabase's infrastructure. It is not your own project, and it is
+      not a service you have a separate account with. Files are stored in a private folder keyed to
+      your account, which no other DigiVault user can read.</p>
+    <p><strong>Signing in.</strong> Backup requires an account, and the account is your email address.
+      You enter it, the server emails you a six-digit code, and you type it back. There is no
+      password. <strong>Your email address is stored on that server</strong> for as long as the
+      account exists — that is the one piece of personal data the developer holds about you, and it
+      exists only to identify your backup on a new phone.</p>
+    <p><strong>What gets uploaded.</strong> Everything in your wallet: the document files themselves
+      (scans and PDFs), and their details — titles, numbers, dates, notes, family member names and
+      photos, vehicles and folders. If you have stored card numbers, those are included too. Nothing
+      is uploaded until you tap <strong>Back up now</strong>, or turn on auto-backup.</p>
+    <p><strong>Who can read it.</strong> This depends entirely on one setting:</p>
+    <ul>
+      <li><strong>With a backup passphrase</strong> (Settings → Cloud backup → <em>Encrypt backup</em>),
+        your data is encrypted on your phone before it leaves it. The server holds only ciphertext, and
+        the passphrase is never uploaded. Nobody — not the developer, not Supabase, not anyone who
+        obtained a copy of the server's data — can read the backup without it. Neither can you, so keep
+        it somewhere safe.</li>
+      <li><strong>Without a passphrase</strong>, the backup is stored as ordinary files. It travels
+        over HTTPS and sits in private storage that requires your signed-in session to read, but
+        <strong>the developer, as the operator of that project, could technically access it.</strong>
+        The developer does not do so, and has no reason to. If that possibility bothers you at all,
+        turn on the passphrase — it takes one tap and costs nothing.</li>
+    </ul>
+    <p><strong>Automatic backup</strong>, when enabled, runs about once a day and only over Wi-Fi.</p>
+    <p><strong>Deleting it.</strong> Settings → Cloud backup → <strong>Delete cloud backup</strong>
+      erases every file and record the server holds for your account, immediately and permanently.
+      Your phone is left untouched. To have the email address itself removed as well, write to
+      <a href="mailto:karanmittal2626@gmail.com">karanmittal2626@gmail.com</a> and it will be deleted
+      within 30 days. <a href="delete-account.html">Full instructions here.</a></p>
+    <p><strong>Third parties.</strong> Supabase is the hosting provider and processes this data only to
+      store it — see <a href="https://supabase.com/privacy">their privacy policy</a>. Nothing is sold,
+      shared with advertisers, or passed to anyone else, ever.</p>
 
     <h2>Sharing a document</h2>
     <p>When you share or download a document, Android hands the file to whichever app you pick. What
@@ -145,6 +179,10 @@
       <li>Deleting a document moves it to Recently Deleted for 30 days, then removes it and its files
         for good.</li>
       <li>Uninstalling the app removes all local data.</li>
+      <li><strong>Settings → Cloud backup → Delete cloud backup</strong> erases everything the server
+        holds for you, without affecting the copy on your phone. Emailing
+        <a href="mailto:karanmittal2626@gmail.com">karanmittal2626@gmail.com</a> removes the account
+        and email address as well — <a href="delete-account.html">how to delete your account</a>.</li>
     </ul>
 
     <h2>Changes</h2>

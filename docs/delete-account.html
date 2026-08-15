@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigiVault — Delete your account and data</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f6fb; --surface: #fff; --text: #141a2a; --muted: #5b6472;
+    --line: #e4e8f0; --accent: #0b57d0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1116; --surface: #171b22; --text: #f2f4f8; --muted: #9aa4b2;
+      --line: #2a303b; --accent: #5b9dff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 64px; background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .card {
+    background: var(--surface); border-radius: 18px; padding: 28px 24px;
+    box-shadow: 0 4px 20px rgba(11,27,58,.07);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 11px; background: var(--accent);
+    display: flex; align-items: center; justify-content: center; flex: none;
+  }
+  .mark svg { width: 22px; height: 22px; fill: #fff; }
+  h1 { font-size: 1.55rem; margin: 0; letter-spacing: -.01em; }
+  .updated { color: var(--muted); font-size: .85rem; margin: 0 0 28px; }
+  h2 { font-size: 1.12rem; margin: 34px 0 10px; letter-spacing: -.01em; }
+  p, li { color: var(--text); }
+  ul, ol { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+  strong { font-weight: 650; }
+  .lede {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border-radius: 12px; padding: 16px 18px; margin: 0 0 8px;
+  }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 28px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .92rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4Zm-1.2 15.2-3.5-3.5 1.4-1.4 2.1 2.1 5-5 1.4 1.4-6.4 6.4Z"/></svg>
+      </span>
+      <h1>Delete your account and data</h1>
+    </div>
+    <p class="updated">DigiVault — Family Documents · Last updated: 15 August 2026</p>
+
+    <p class="lede">
+      DigiVault only has an account at all if you turned on <strong>cloud backup</strong>. If you never
+      did, there is nothing on any server to delete — uninstalling the app removes everything, because
+      everything was only ever on your phone.
+    </p>
+
+    <h2>Option 1 — delete the backup from inside the app</h2>
+    <p>This is instant, and it is the whole of the data.</p>
+    <ol>
+      <li>Open DigiVault.</li>
+      <li>Go to <strong>Settings → Cloud backup &amp; sync</strong>.</li>
+      <li>Sign in, if you are not already.</li>
+      <li>Tap <strong>Delete cloud backup</strong> and confirm.</li>
+    </ol>
+    <p>Every file and every record the server holds for your account is erased immediately and
+      permanently. The documents on your phone are <em>not</em> touched — if you also want those gone,
+      uninstall the app.</p>
+    <p>What this leaves behind is your email address, which is what the account is made of. To remove
+      that too, use option 2.</p>
+
+    <h2>Option 2 — delete the account as well</h2>
+    <p>Email <a href="mailto:karanmittal2626@gmail.com?subject=Delete%20my%20DigiVault%20account">karanmittal2626@gmail.com</a>
+      from the address you signed in with, asking for your DigiVault account to be deleted. Sending it
+      from that address is what proves it is yours; a request from a different address cannot be acted
+      on.</p>
+    <p>The account, the email address and any remaining backup data are deleted within
+      <strong>30 days</strong>. You will get a reply confirming it is done.</p>
+
+    <h2>What is deleted, and what is kept</h2>
+    <table>
+      <tr><th>Data</th><th>What happens</th></tr>
+      <tr>
+        <td>Backed-up document files (scans, PDFs)</td>
+        <td>Deleted immediately by “Delete cloud backup”, or within 30 days by email request.</td>
+      </tr>
+      <tr>
+        <td>Backed-up details — titles, numbers, dates, notes, family members, vehicles, folders</td>
+        <td>Deleted immediately by “Delete cloud backup”, or within 30 days by email request.</td>
+      </tr>
+      <tr>
+        <td>Your email address (the account itself)</td>
+        <td>Deleted within 30 days of an email request. It is the only personal data kept after
+          “Delete cloud backup”.</td>
+      </tr>
+      <tr>
+        <td>Documents stored on your phone</td>
+        <td>Never sent anywhere and never touched by either option. Removed by uninstalling the app,
+          or one at a time in the app.</td>
+      </tr>
+      <tr>
+        <td>Analytics, advertising, tracking or usage data</td>
+        <td>None exists. DigiVault does not collect any.</td>
+      </tr>
+    </table>
+    <p>Nothing is retained for any longer than the above — there are no backups of backups, and no
+      archived copies.</p>
+
+    <h2>Questions</h2>
+    <p>Write to <a href="mailto:karanmittal2626@gmail.com">karanmittal2626@gmail.com</a>. The full
+      <a href="index.html">privacy policy</a> explains what cloud backup stores in the first place.</p>
+  </div>
+  <footer>DigiVault · Family document wallet</footer>
+</main>
+</body>
+</html>
