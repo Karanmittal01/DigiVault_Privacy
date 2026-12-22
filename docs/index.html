@@ -61,48 +61,56 @@
       </span>
       <h1>DigiVault — Privacy Policy</h1>
     </div>
-    <p class="updated">Last updated: 15 August 2026</p>
+    <p class="updated">Last updated: 22 December 2026</p>
 
     <p class="lede">
-      DigiVault is a personal document wallet for you and your family. It is built so that your
-      documents stay on your phone. This policy explains exactly what that means, and the few cases
-      where something leaves the device — every one of which you switch on yourself.
+      DigiVault is a personal document wallet for you and your family. This policy explains what it
+      stores, and each case where something leaves your device.
     </p>
 
     <h2>The short version</h2>
     <ul>
       <li><strong>Your documents live on your phone</strong>, in DigiVault's own private storage, in a
-        folder no other app can read. Using the app normally sends nothing anywhere.</li>
+        folder no other app can read. What is sent from it is described below.</li>
       <li><strong>There is no analytics, no advertising and no tracking</strong>, anywhere in the app.
         Nothing is collected in the background, ever.</li>
-      <li>Three features can send data off the device. <strong>All three are off until you turn them
-        on</strong>, and each is described below.</li>
-      <li>One of those three — <strong>cloud backup</strong> — uses a server the developer runs, and
-        needs your email address to sign you in. If you turn it on, read that section; it is the only
-        part of DigiVault where the developer holds anything of yours.</li>
+      <li>Four features can send data off the device, and each is described below.</li>
+      <li>Two of them, <strong>cloud backup</strong> and <strong>big files</strong>, keep what you
+        store on servers the developer runs, under the email address you sign in with. Please read
+        those two sections.</li>
     </ul>
 
     <h2>What DigiVault stores, and where</h2>
     <p>Everything you add — scans, PDFs, names, numbers, dates, notes, family members, vehicles,
-      folders — is written to the app's private storage on your device. It is not uploaded anywhere as
-      part of normal use.</p>
+      folders — is written to the app's private storage on your device. When any of it is also sent
+      elsewhere is described below.</p>
     <p>If you turn on the app lock, your PIN is stored in the Android keystore, not in the app's own
       files.</p>
     <p>Uninstalling DigiVault deletes all of it. Please export a backup first if you want to keep it.</p>
 
-    <h2>The three things that can leave your phone</h2>
+    <h2>The four things that can leave your phone</h2>
 
-    <h3>1. Reading documents (OCR) — off by default</h3>
-    <p>If you turn this on in <strong>Settings → Reading documents</strong>, the image of the document
-      you are adding is sent to the provider you choose, using <strong>an API key you supply
-      yourself</strong>:</p>
+    <h3>1. Reading documents: only when you ask</h3>
+    <p>When you ask DigiVault to read something (<strong>Read details</strong> on a document, a
+      photo of a card, a gift card, a vehicle's papers), that picture or PDF is sent to be read,
+      so its number, dates and names can be filled in. It is sent only at that moment, never in
+      the background. If you never ask, nothing is sent.</p>
+    <p>Where it goes depends on whether you have added a Google Gemini key of your own in
+      <strong>Settings → Reading documents</strong>:</p>
     <ul>
-      <li><strong>Google Gemini</strong> — see <a href="https://policies.google.com/privacy">Google's privacy policy</a></li>
-      <li><strong>OCR.space</strong> — see <a href="https://ocr.space/privacypolicy">their privacy policy</a></li>
+        <li><strong>Without a key</strong>, it goes to <strong>OCR.space</strong>, by way of the
+        developer's server (karanmittal.com), which passes it on and does not keep it. Your
+        sign-in details are not passed on with it. See <a
+        href="https://ocr.space/privacypolicy">their privacy policy</a>.</li>
+        <li><strong>With a key</strong>, it goes to <strong>Google Gemini</strong>, under your
+        own Google account. In the web app it passes through the developer's server on the way,
+        and is not kept there. <strong>On a free key, Google may use what is sent to improve its
+        products, and people may review it.</strong> See <a
+        href="https://policies.google.com/privacy">Google's privacy policy</a>. If Gemini cannot
+        answer, for example because the day's free limit is used up, the picture or PDF goes to
+        OCR.space as above.</li>
     </ul>
-    <p>The image is sent only at the moment you add a document and ask for it to be read. Nothing is
-      sent in the background. Your relationship for this data is with that provider, under your own
-      account.</p>
+    <p>Your Gemini key is kept only on the device you add it on.</p>
 
     <h3>2. Ask your wallet — off by default</h3>
     <p>Also requires your own Google Gemini API key. When you ask a question, DigiVault sends
@@ -114,8 +122,7 @@
     <p>The screen shows you exactly what would be sent, in full, before you ask anything.</p>
 
     <h3>3. Cloud backup — off by default</h3>
-    <p>This is the one part of DigiVault that involves a server, and it is worth reading carefully
-      before you switch it on.</p>
+    <p>This keeps a copy of your wallet on a server, and is worth reading carefully.</p>
     <p><strong>Where it goes.</strong> Backups are uploaded to a
       <a href="https://supabase.com">Supabase</a> project <strong>operated by the developer of
       DigiVault</strong>, hosted on Supabase's infrastructure. It is not your own project, and it is
@@ -153,10 +160,35 @@
       store it — see <a href="https://supabase.com/privacy">their privacy policy</a>. Nothing is sold,
       shared with advertisers, or passed to anyone else, ever.</p>
 
+    <h3>4. Big files: kept apart from the rest</h3>
+    <p>Files over 35 MB that you add to My Files, such as videos, are too big for the storage
+      the rest of your account uses. They are kept separately so that they reach your other
+      devices too.</p>
+    <p><strong>Where they go.</strong> To private storage on <a
+      href="https://www.cloudflare.com/privacypolicy/">Cloudflare R2</a>, <strong>operated by
+      the developer of DigiVault</strong>, in Cloudflare's Asia-Pacific region. It has no public
+      address.</p>
+    <p><strong>When.</strong> They upload by themselves while you are signed in and DigiVault is
+      open. Your other devices download one only when you ask them to.</p>
+    <p><strong>How they are protected.</strong> Each file is encrypted on your phone before it
+      leaves, with a key made for that file alone. The key is not stored with the file: it is
+      kept among your wallet's own details, and is protected in the same way they are. What the
+      storage itself shows is which account a file belongs to, its size and when it was
+      uploaded, not its name or what is in it.</p>
+    <p><strong>Sharing one as a link.</strong> Anyone you give the link to can download the file
+      until you stop the link or delete the file. The link itself carries what is needed to open
+      it, so send it only to people you mean to have it.</p>
+    <p><strong>Deleting them.</strong> Settings → Big file storage deletes a file from the
+      storage straight away. One you delete elsewhere in the app stays while it is in Recently
+      Deleted, and is cleared from the storage by a later sync once it is gone for good.
+      <strong>Delete everything in this account</strong>, in Settings → Account &amp; backup,
+      deletes all of them, along with everything else in the account, including the copy on your
+      phone.</p>
+
     <h2>Sharing a document</h2>
     <p>When you share or download a document, Android hands the file to whichever app you pick. What
-      happens to it then is governed by that app. DigiVault keeps a local record of what you shared and
-      when, so you can answer "who did I give this to?". That record never leaves your phone.</p>
+      happens to it then is governed by that app. DigiVault keeps no record of what you shared, when,
+      or with whom.</p>
 
     <h2>Permissions, and why</h2>
     <table>
@@ -173,8 +205,8 @@
 
     <h2>Your control</h2>
     <ul>
-      <li>Every feature that sends data can be turned off in Settings, and each keeps working as a
-        local-only app when off.</li>
+      <li>Documents are read only when you ask, and nothing goes to Google unless you add a key of your
+        own. Big files can be deleted from storage one by one in Settings → Big file storage.</li>
       <li><strong>Settings → Export to a file</strong> gives you everything in one file, at any time.</li>
       <li>Deleting a document moves it to Recently Deleted for 30 days, then removes it and its files
         for good.</li>
