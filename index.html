@@ -70,25 +70,28 @@
 
     <h2>The short version</h2>
     <ul>
-      <li><strong>Your documents live on your phone</strong>, in DigiVault's own private storage, in a
-        folder no other app can read. What is sent from it is described below.</li>
-      <li><strong>There is no analytics, no advertising and no tracking</strong>, anywhere in the app.
-        Nothing is collected in the background, ever.</li>
-      <li>Four features can send data off the device, and each is described below.</li>
-      <li>Two of them, <strong>cloud backup</strong> and <strong>big files</strong>, keep what you
-        store on servers the developer runs, under the email address you sign in with. Please read
-        those two sections.</li>
+      <li><strong>Your documents belong to your account.</strong> You sign in to use DigiVault.
+        Your documents are kept on your phone, in DigiVault's own private storage that no other app
+        can read, and an encrypted copy is kept in your account so that they are there on your
+        other devices too.</li>
+      <li><strong>There is no analytics, no advertising and no tracking</strong>, anywhere in the
+        app.</li>
+      <li>What can leave your phone is described below, feature by feature.</li>
+      <li>Your <strong>account</strong>, <strong>big files</strong> and <strong>shared
+        links</strong> are kept on servers the developer runs. Please read those sections.</li>
     </ul>
 
     <h2>What DigiVault stores, and where</h2>
-    <p>Everything you add — scans, PDFs, names, numbers, dates, notes, family members, vehicles,
-      folders — is written to the app's private storage on your device. When any of it is also sent
-      elsewhere is described below.</p>
-    <p>If you turn on the app lock, your PIN is stored in the Android keystore, not in the app's own
-      files.</p>
-    <p>Uninstalling DigiVault deletes all of it. Please export a backup first if you want to keep it.</p>
+    <p>Everything you add (scans, PDFs, names, numbers, dates, notes, family members, vehicles,
+      folders) is written to the app's private storage on your device. The same is kept, encrypted,
+      in your account. When any of it is also sent elsewhere is described below.</p>
+    <p>If you turn on the app lock, your PIN is stored in the Android keystore, not in the app's
+      own files.</p>
+    <p><strong>Signing out</strong> or uninstalling DigiVault removes it from that phone. Your
+      account keeps its copy until you delete it: see <a href="delete-account.html">how to delete
+      your account and data</a>.</p>
 
-    <h2>The four things that can leave your phone</h2>
+    <h2>What can leave your phone</h2>
 
     <h3>1. Reading documents: only when you ask</h3>
     <p>When you ask DigiVault to read something (<strong>Read details</strong> on a document, a
@@ -121,44 +124,49 @@
     </ul>
     <p>The screen shows you exactly what would be sent, in full, before you ask anything.</p>
 
-    <h3>3. Cloud backup — off by default</h3>
-    <p>This keeps a copy of your wallet on a server, and is worth reading carefully.</p>
-    <p><strong>Where it goes.</strong> Backups are uploaded to a
-      <a href="https://supabase.com">Supabase</a> project <strong>operated by the developer of
-      DigiVault</strong>, hosted on Supabase's infrastructure. It is not your own project, and it is
-      not a service you have a separate account with. Files are stored in a private folder keyed to
-      your account, which no other DigiVault user can read.</p>
-    <p><strong>Signing in.</strong> Backup requires an account, and the account is your email address.
-      You enter it, the server emails you a six-digit code, and you type it back. There is no
-      password. <strong>Your email address is stored on that server</strong> for as long as the
-      account exists — that is the one piece of personal data the developer holds about you, and it
-      exists only to identify your backup on a new phone.</p>
-    <p><strong>What gets uploaded.</strong> Everything in your wallet: the document files themselves
-      (scans and PDFs), and their details — titles, numbers, dates, notes, family member names and
-      photos, vehicles and folders. If you have stored card numbers, those are included too. Nothing
-      is uploaded until you tap <strong>Back up now</strong>, or turn on auto-backup.</p>
-    <p><strong>Who can read it.</strong> This depends entirely on one setting:</p>
-    <ul>
-      <li><strong>With a backup passphrase</strong> (Settings → Cloud backup → <em>Encrypt backup</em>),
-        your data is encrypted on your phone before it leaves it. The server holds only ciphertext, and
-        the passphrase is never uploaded. Nobody — not the developer, not Supabase, not anyone who
-        obtained a copy of the server's data — can read the backup without it. Neither can you, so keep
-        it somewhere safe.</li>
-      <li><strong>Without a passphrase</strong>, the backup is stored as ordinary files. It travels
-        over HTTPS and sits in private storage that requires your signed-in session to read, but
-        <strong>the developer, as the operator of that project, could technically access it.</strong>
-        The developer does not do so, and has no reason to. If that possibility bothers you at all,
-        turn on the passphrase — it takes one tap and costs nothing.</li>
-    </ul>
-    <p><strong>Automatic backup</strong>, when enabled, runs about once a day and only over Wi-Fi.</p>
-    <p><strong>Deleting it.</strong> Settings → Cloud backup → <strong>Delete cloud backup</strong>
-      erases every file and record the server holds for your account, immediately and permanently.
-      Your phone is left untouched. To have the email address itself removed as well, write to
-      <a href="mailto:karanmittal2626@gmail.com">karanmittal2626@gmail.com</a> and it will be deleted
-      within 30 days. <a href="delete-account.html">Full instructions here.</a></p>
-    <p><strong>Third parties.</strong> Supabase is the hosting provider and processes this data only to
-      store it — see <a href="https://supabase.com/privacy">their privacy policy</a>. Nothing is sold,
-      shared with advertisers, or passed to anyone else, ever.</p>
+    <h3>3. Your account and sync: always on</h3>
+    <p>You need to be signed in to use DigiVault, and while you are, your wallet is kept in step
+      with your account by itself. This is worth reading carefully.</p>
+    <p><strong>What the developer holds about you.</strong> Your <strong>email address</strong>,
+      your <strong>mobile number</strong>, your <strong>name</strong> if you gave one, and your
+      <strong>profile picture</strong> if you added one. They are used to sign you in, to get you
+      back into your account, and to show your profile on your own devices. They are kept for as
+      long as the account exists. Unlike your documents, they are not encrypted with your
+      passphrase.</p>
+    <p><strong>Signing in.</strong> There is no password. A six-digit code is sent to your email
+      address or texted to your mobile number. The text is sent by Google's Firebase, which is
+      given your number to do it: see <a href="https://policies.google.com/privacy">Google's
+      privacy policy</a>.</p>
+    <p><strong>What is uploaded.</strong> Everything in your wallet: the document files (up to 35
+      MB each; larger ones are described in the next section), and their details, such as titles,
+      numbers, dates, notes, family members' names and photos, vehicles, folders and gift cards. If
+      you have saved card numbers, CVVs or PINs, those are included too. Changes are sent within
+      moments, whenever DigiVault is open and online.</p>
+    <p><strong>Where it goes.</strong> To a <a href="https://supabase.com">Supabase</a> project
+      <strong>operated by the developer of DigiVault</strong>, in a private area for your account
+      that no other DigiVault user can read. Your mobile number, profile picture and recovery copy
+      (below) are kept in the developer's database at <a
+      href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
+    <p><strong>Who can read it.</strong> Your wallet is encrypted on your device, with a key made
+      from your <strong>passphrase</strong>, before it is uploaded. The passphrase itself is never
+      sent. Neither Supabase nor another user can read what is stored there.</p>
+    <p><strong>The developer could, technically.</strong> So that a forgotten passphrase does not
+      cost you your documents, a <strong>recovery copy of your key</strong> is kept on the
+      developer's server. It is sealed with a secret that only that server holds, and is given back
+      only to someone who is signed in to your account and has a code sent to your email and
+      another sent to your mobile number. You are told by email whenever it is used. But because
+      the developer runs the server, and holds both the sealed copy and the secret that opens it,
+      the developer would be able to unlock your wallet. The developer does not do so.</p>
+    <p><strong>Deleting it.</strong> Settings → Account &amp; backup → <strong>Delete everything in
+      this account</strong> erases the documents and details stored in your account, <strong>and
+      the copy on your phone and on every other device signed in to it</strong>. It cannot be
+      undone, so export anything you want to keep first. It does not remove your email address,
+      mobile number, name, profile picture or recovery copy, and it does not stop links you have
+      shared. For those, see <a href="delete-account.html">how to delete your account and
+      data</a>.</p>
+    <p><strong>Third parties.</strong> Supabase, Cloudflare and Firebase process this data only to
+      provide the service described: see <a href="https://supabase.com/privacy">Supabase's privacy
+      policy</a>. Nothing is sold or shared with advertisers.</p>
 
     <h3>4. Big files: kept apart from the rest</h3>
     <p>Files over 35 MB that you add to My Files, such as videos, are too big for the storage
@@ -182,13 +190,32 @@
       storage straight away. One you delete elsewhere in the app stays while it is in Recently
       Deleted, and is cleared from the storage by a later sync once it is gone for good.
       <strong>Delete everything in this account</strong>, in Settings → Account &amp; backup,
-      deletes all of them, along with everything else in the account, including the copy on your
-      phone.</p>
+      deletes all of them, along with your other documents, including the copies on your phone and
+      your other devices.</p>
 
-    <h2>Sharing a document</h2>
-    <p>When you share or download a document, Android hands the file to whichever app you pick. What
-      happens to it then is governed by that app. DigiVault keeps no record of what you shared, when,
-      or with whom.</p>
+    <h3>5. Shared links, and sending to another account: only when you ask</h3>
+    <p><strong>Shared links.</strong> You can share a folder or some documents as a link that opens
+      in any browser. The files are encrypted on your phone and kept on the developer's server at
+      Cloudflare. The key is in the link itself and is never sent to the server, so the developer
+      cannot open the files without the link. What the server can read is the <strong>name you gave
+      the share</strong>, because it appears in chat previews, along with the number of files and
+      their sizes.</p>
+    <p><strong>Anyone who has the link can open it</strong>, so send it only to people you mean to
+      have it. You can add a passcode. A link made from a whole folder keeps up with that folder:
+      what you add to it later is shared too. A link works <strong>until you stop it</strong>, in
+      Settings → Shared links, which deletes its files from the server.</p>
+    <p><strong>Sending to another DigiVault account.</strong> In Settings → Family sharing you can
+      send documents to somebody by their email address. They are encrypted so that only that
+      person's account can open them. Until they accept or decline, the server holds the encrypted
+      files, both email addresses, and the number and size of the files. They see your email
+      address. All of it is deleted from the server once they answer, once you cancel, or after 30
+      days. A copy they accept is theirs, and you cannot take it back.</p>
+
+    <h2>Sharing a document as a file</h2>
+    <p>When you share or download a document as a file, your phone hands it to whichever app you
+      pick. What happens to it then is governed by that app. DigiVault keeps no record of files
+      shared this way. It does keep a list of the links you have made, so that you can stop
+      them.</p>
 
     <h2>Permissions, and why</h2>
     <table>
@@ -205,16 +232,24 @@
 
     <h2>Your control</h2>
     <ul>
-      <li>Documents are read only when you ask, and nothing goes to Google unless you add a key of your
-        own. Big files can be deleted from storage one by one in Settings → Big file storage.</li>
-      <li><strong>Settings → Export to a file</strong> gives you everything in one file, at any time.</li>
-      <li>Deleting a document moves it to Recently Deleted for 30 days, then removes it and its files
-        for good.</li>
-      <li>Uninstalling the app removes all local data.</li>
-      <li><strong>Settings → Cloud backup → Delete cloud backup</strong> erases everything the server
-        holds for you, without affecting the copy on your phone. Emailing
-        <a href="mailto:karanmittal2626@gmail.com">karanmittal2626@gmail.com</a> removes the account
-        and email address as well — <a href="delete-account.html">how to delete your account</a>.</li>
+      <li>Documents are read only when you ask, and nothing goes to Google Gemini unless you add a
+        key of your own. Big files can be deleted from storage one by one in Settings → Big file
+        storage.</li>
+      <li><strong>Settings → Account &amp; backup → Export to a file</strong> gives you everything
+        in one file, at any time.</li>
+      <li>Deleting a document moves it to Recently Deleted for 30 days, then removes it and its
+        files for good.</li>
+      <li><strong>Settings → Shared links</strong> shows every link you have open, and stops
+        it.</li>
+      <li>Signing out, or uninstalling the app, removes your documents from that phone. Your
+        account keeps its copy.</li>
+      <li><strong>Settings → Account &amp; backup → Delete everything in this account</strong>
+        erases your documents from the account <strong>and from every device signed in to it, this
+        phone included</strong>.</li>
+      <li>Writing to <a href="mailto:karanmittal2626@gmail.com">karanmittal2626@gmail.com</a>
+        removes the account itself, with your email address, mobile number, name, picture and
+        recovery copy. See <a href="delete-account.html">how to delete your account and
+        data</a>.</li>
     </ul>
 
     <h2>Changes</h2>
