@@ -93,11 +93,15 @@
 
     <h2>What can leave your phone</h2>
 
-    <h3>1. Reading documents: only when you ask</h3>
-    <p>When you ask DigiVault to read something (<strong>Read details</strong> on a document, a
-      photo of a card, a gift card, a vehicle's papers), that picture or PDF is sent to be read,
-      so its number, dates and names can be filled in. It is sent only at that moment, never in
-      the background. If you never ask, nothing is sent.</p>
+    <h3>1. Reading documents</h3>
+    <p>When you ask DigiVault to read something (<strong>Read details</strong> on a document, a photo
+      of a card, a gift card, <strong>Fill from the papers</strong> for one vehicle or all of them),
+      those pictures or PDFs are sent to be read, so their numbers, dates and names can be filled
+      in.</p>
+    <p>If you have added a Google Gemini key of your own, a photo or PDF you add as a document is
+      also read <strong>as you add it</strong>. To have it read only when you ask, switch off
+      <strong>Settings → Reading documents → Read as I add</strong>. Without a key, nothing is sent
+      unless you ask. Nothing is ever read in the background.</p>
     <p>Where it goes depends on whether you have added a Google Gemini key of your own in
       <strong>Settings → Reading documents</strong>:</p>
     <ul>
@@ -157,13 +161,14 @@
       another sent to your mobile number. You are told by email whenever it is used. But because
       the developer runs the server, and holds both the sealed copy and the secret that opens it,
       the developer would be able to unlock your wallet. The developer does not do so.</p>
-    <p><strong>Deleting it.</strong> Settings → Account &amp; backup → <strong>Delete everything in
-      this account</strong> erases the documents and details stored in your account, <strong>and
-      the copy on your phone and on every other device signed in to it</strong>. It cannot be
-      undone, so export anything you want to keep first. It does not remove your email address,
-      mobile number, name, profile picture or recovery copy, and it does not stop links you have
-      shared. For those, see <a href="delete-account.html">how to delete your account and
-      data</a>.</p>
+    <p><strong>Deleting it.</strong> Settings → Account &amp; backup → <strong>Delete everything in this
+      account</strong> erases the documents and details stored in your account, <strong>and the copy
+      on your phone and on every other device signed in to it</strong>. It also stops every link you
+      have shared, takes back documents you sent to another account that are still waiting for an
+      answer, and removes your mobile number, name, profile picture and recovery copy. It cannot be
+      undone, so export anything you want to keep first. Only your email address stays, so that you
+      can sign in again: to have that removed too, see <a href="delete-account.html">how to delete
+      your account and data</a>.</p>
     <p><strong>Third parties.</strong> Supabase, Cloudflare and Firebase process this data only to
       provide the service described: see <a href="https://supabase.com/privacy">Supabase's privacy
       policy</a>. Nothing is sold or shared with advertisers.</p>
@@ -211,6 +216,17 @@
       address. All of it is deleted from the server once they answer, once you cancel, or after 30
       days. A copy they accept is theirs, and you cannot take it back.</p>
 
+    <h3>6. Gift card balances: only when you ask</h3>
+    <p>When you tap <strong>Check balance on Woohoo</strong> on a gift card, or <strong>Refresh all</strong>,
+      DigiVault opens the website of <strong>Woohoo</strong> (woohoo.in, run by Pine Labs), which is
+      where the balance is kept. In the Android app it opens inside DigiVault, and the <strong>card
+      number and PIN are filled in and submitted for you</strong>. Elsewhere they are copied, for you
+      to paste there yourself. The balance Woohoo shows is then saved on your card.</p>
+    <p>Woohoo may ask you to sign in with your mobile number. What you type there goes to Woohoo,
+      not to DigiVault. The website is Woohoo's, and may set cookies of its own: see <a
+      href="https://www.woohoo.in/privacy">their privacy policy</a>. If you never check a balance,
+      nothing is sent to them.</p>
+
     <h2>Sharing a document as a file</h2>
     <p>When you share or download a document as a file, your phone hands it to whichever app you
       pick. What happens to it then is governed by that app. DigiVault keeps no record of files
@@ -232,9 +248,9 @@
 
     <h2>Your control</h2>
     <ul>
-      <li>Documents are read only when you ask, and nothing goes to Google Gemini unless you add a
-        key of your own. Big files can be deleted from storage one by one in Settings → Big file
-        storage.</li>
+      <li>Nothing goes to Google Gemini unless you add a key of your own, and reading documents as you
+        add them can be switched off. Big files can be deleted from storage one by one in Settings →
+        Big file storage.</li>
       <li><strong>Settings → Account &amp; backup → Export to a file</strong> gives you everything
         in one file, at any time.</li>
       <li>Deleting a document moves it to Recently Deleted for 30 days, then removes it and its
@@ -243,12 +259,13 @@
         it.</li>
       <li>Signing out, or uninstalling the app, removes your documents from that phone. Your
         account keeps its copy.</li>
-      <li><strong>Settings → Account &amp; backup → Delete everything in this account</strong>
-        erases your documents from the account <strong>and from every device signed in to it, this
-        phone included</strong>.</li>
+      <li><strong>Settings → Account &amp; backup → Delete everything in this account</strong> erases
+        your documents from the account <strong>and from every device signed in to it, this phone
+        included</strong>, stops your shared links, and removes your mobile number, name, picture and
+        recovery copy.</li>
       <li>Writing to <a href="mailto:karanmittal2626@gmail.com">karanmittal2626@gmail.com</a>
-        removes the account itself, with your email address, mobile number, name, picture and
-        recovery copy. See <a href="delete-account.html">how to delete your account and
+        removes the account itself, with your
+        email address and anything else still kept for it. See <a href="delete-account.html">how to delete your account and
         data</a>.</li>
     </ul>
 
