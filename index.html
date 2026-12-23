@@ -77,8 +77,7 @@
       <li><strong>There is no analytics, no advertising and no tracking</strong>, anywhere in the
         app.</li>
       <li>What can leave your phone is described below, feature by feature.</li>
-      <li>Your <strong>account</strong>, <strong>big files</strong> and <strong>shared
-        links</strong> are kept on servers the developer runs. Please read those sections.</li>
+      <li>Your <strong>account</strong> and <strong>shared links</strong> are kept on servers the developer runs. Please read those sections.</li>
     </ul>
 
     <h2>What DigiVault stores, and where</h2>
@@ -141,11 +140,11 @@
       address or texted to your mobile number. The text is sent by Google's Firebase, which is
       given your number to do it: see <a href="https://policies.google.com/privacy">Google's
       privacy policy</a>.</p>
-    <p><strong>What is uploaded.</strong> Everything in your wallet: the document files (up to 35
-      MB each; larger ones are described in the next section), and their details, such as titles,
+    <p><strong>What is uploaded.</strong> Everything in your wallet: the document files (up to 35 MB each), and their details, such as titles,
       numbers, dates, notes, family members' names and photos, vehicles, folders and gift cards. If
       you have saved card numbers, CVVs or PINs, those are included too. Changes are sent within
-      moments, whenever DigiVault is open and online.</p>
+      moments, whenever DigiVault is open and online. Files over 35 MB stay only on the phone you
+      added them on.</p>
     <p><strong>Where it goes.</strong> To a <a href="https://supabase.com">Supabase</a> project
       <strong>operated by the developer of DigiVault</strong>, in a private area for your account
       that no other DigiVault user can read. Your mobile number, profile picture and recovery copy
@@ -161,6 +160,11 @@
       another sent to your mobile number. You are told by email whenever it is used. But because
       the developer runs the server, and holds both the sealed copy and the secret that opens it,
       the developer would be able to unlock your wallet. The developer does not do so.</p>
+    <p>You can also save a recovery code. The server keeps a copy of your key sealed with that code,
+      but not the code itself, so that copy cannot be opened without it.</p>
+    <p><strong>Changing your mobile number.</strong> If a new mobile number cannot be confirmed from
+      a device that already opens your wallet, it takes effect after 7 days, and you are told by
+      email so you can stop it.</p>
     <p><strong>Deleting it.</strong> Settings → Account &amp; backup → <strong>Delete everything in this
       account</strong> erases the documents and details stored in your account, <strong>and the copy
       on your phone and on every other device signed in to it</strong>. It also stops every link you
@@ -173,32 +177,7 @@
       provide the service described: see <a href="https://supabase.com/privacy">Supabase's privacy
       policy</a>. Nothing is sold or shared with advertisers.</p>
 
-    <h3>4. Big files: kept apart from the rest</h3>
-    <p>Files over 35 MB that you add to My Files, such as videos, are too big for the storage
-      the rest of your account uses. They are kept separately so that they reach your other
-      devices too.</p>
-    <p><strong>Where they go.</strong> To private storage on <a
-      href="https://www.cloudflare.com/privacypolicy/">Cloudflare R2</a>, <strong>operated by
-      the developer of DigiVault</strong>, in Cloudflare's Asia-Pacific region. It has no public
-      address.</p>
-    <p><strong>When.</strong> They upload by themselves while you are signed in and DigiVault is
-      open. Your other devices download one only when you ask them to.</p>
-    <p><strong>How they are protected.</strong> Each file is encrypted on your phone before it
-      leaves, with a key made for that file alone. The key is not stored with the file: it is
-      kept among your wallet's own details, and is protected in the same way they are. What the
-      storage itself shows is which account a file belongs to, its size and when it was
-      uploaded, not its name or what is in it.</p>
-    <p><strong>Sharing one as a link.</strong> Anyone you give the link to can download the file
-      until you stop the link or delete the file. The link itself carries what is needed to open
-      it, so send it only to people you mean to have it.</p>
-    <p><strong>Deleting them.</strong> Settings → Big file storage deletes a file from the
-      storage straight away. One you delete elsewhere in the app stays while it is in the
-      Archive, and is cleared from the storage by a later sync once it is gone for good.
-      <strong>Delete everything in this account</strong>, in Settings → Account &amp; backup,
-      deletes all of them, along with your other documents, including the copies on your phone and
-      your other devices.</p>
-
-    <h3>5. Shared links, and sending to another account: only when you ask</h3>
+    <h3>4. Shared links, and sending to another account: only when you ask</h3>
     <p><strong>Shared links.</strong> You can share a folder or some documents as a link that opens
       in any browser. The files are encrypted on your phone and kept on the developer's server at
       Cloudflare. The key is in the link itself and is never sent to the server, so the developer
@@ -216,7 +195,7 @@
       address. All of it is deleted from the server once they answer, once you cancel, or after 30
       days. A copy they accept is theirs, and you cannot take it back.</p>
 
-    <h3>6. Gift card balances: only when you ask</h3>
+    <h3>5. Gift card balances: only when you ask</h3>
     <p>When you tap <strong>Check balance on Woohoo</strong> on a gift card, or <strong>Refresh all</strong>,
       DigiVault opens the website of <strong>Woohoo</strong> (woohoo.in, run by Pine Labs), which is
       where the balance is kept. In the Android app it opens inside DigiVault, and the <strong>card
@@ -227,11 +206,11 @@
       href="https://www.woohoo.in/privacy">their privacy policy</a>. If you never check a balance,
       nothing is sent to them.</p>
 
-    <h3>7. App updates</h3>
+    <h3>6. App updates</h3>
     <p>When DigiVault opens, it checks Expo for updates. This sends a random install number, your app
       version and, after a crash, a short note about it. It is not used for tracking.</p>
 
-    <h3>8. Crash reports</h3>
+    <h3>7. Crash reports</h3>
     <p>If something in DigiVault fails, a short note about it is sent to the developer's server at
       Cloudflare, and a fault not seen before is emailed to the developer. The note has the error
       message, with numbers, quoted text, email addresses and file addresses removed, the part of
@@ -261,8 +240,7 @@
     <h2>Your control</h2>
     <ul>
       <li>Nothing goes to Google Gemini unless you add a key of your own, and reading documents as you
-        add them can be switched off. Big files can be deleted from storage one by one in Settings →
-        Big file storage.</li>
+        add them can be switched off.</li>
       <li><strong>Settings → Account &amp; backup → Export to a file</strong> gives you everything
         in one file, at any time.</li>
       <li>Deleting a document moves it to the Archive for 30 days, then removes it and its
