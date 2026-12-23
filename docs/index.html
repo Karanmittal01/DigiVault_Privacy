@@ -231,6 +231,14 @@
     <p>When DigiVault opens, it checks Expo for updates. This sends a random install number, your app
       version and, after a crash, a short note about it. It is not used for tracking.</p>
 
+    <h3>8. Crash reports</h3>
+    <p>If something in DigiVault fails, a short note about it is sent to the developer's server at
+      Cloudflare, and a fault not seen before is emailed to the developer. The note has the error
+      message, with numbers, quoted text, email addresses and file addresses removed, the part of
+      the app it happened in, and the versions of the app and of your phone's system. It does not
+      say who you are, and no documents are sent with it. Notes are deleted 90 days after the fault
+      was last seen. To stop them, switch off <strong>Settings → About → Crash reports</strong>.</p>
+
     <h2>Sharing a document as a file</h2>
     <p>When you share or download a document as a file, your phone hands it to whichever app you
       pick. What happens to it then is governed by that app. DigiVault keeps no record of files
