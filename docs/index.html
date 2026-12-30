@@ -93,40 +93,34 @@
     <h2>What can leave your phone</h2>
 
     <h3>1. Reading documents</h3>
-    <p>When you ask DigiVault to read something (<strong>Read details</strong> on a document, a photo
-      of a card, a gift card, <strong>Fill from the papers</strong> for one vehicle or all of them),
-      those pictures or PDFs are sent to be read, so their numbers, dates and names can be filled
-      in.</p>
-    <p>If you have added a Google Gemini key of your own, a photo or PDF you add as a document is
-      also read <strong>as you add it</strong>. To have it read only when you ask, switch off
-      <strong>Settings → Reading documents → Read as I add</strong>. Without a key, nothing is sent
-      unless you ask. Nothing is ever read in the background.</p>
-    <p>Where it goes depends on whether you have added a Google Gemini key of your own in
-      <strong>Settings → Reading documents</strong>:</p>
-    <ul>
-        <li>Without a key of your own, what you ask to be read goes to <strong>Google
-        Gemini</strong> through the developer's server, which does not keep it. This is a paid
-        service, so Google does not use it to improve its products. The server counts how many reads
-        each account makes in a month. When the monthly limit is used up, it goes to <a
-        href="https://ocr.space/privacypolicy">OCR.space</a> instead.</li>
-        <li><strong>With a key</strong>, it goes to <strong>Google Gemini</strong>, under your
-        own Google account. In the web app it passes through the developer's server on the way,
-        and is not kept there. <strong>On a free key, Google may use what is sent to improve its
-        products, and people may review it.</strong> See <a
-        href="https://policies.google.com/privacy">Google's privacy policy</a>. If Gemini cannot
-        answer, for example because the day's free limit is used up, the picture or PDF goes to
-        OCR.space as above.</li>
-    </ul>
-    <p>Your Gemini key is kept only on the device you add it on.</p>
+    <p>When you ask DigiVault to read something, those pictures or PDFs are sent to be read, so
+      their numbers, dates and names can be filled in. Asking is: adding a paper from the
+      <strong>+</strong> button, which sorts it for you; <strong>Fill in the details</strong> on a
+      document; a photo of a card or a gift card; <strong>Fill from the papers</strong> for one
+      vehicle or all of them.</p>
+    <p>With <strong>Settings → Reading documents → Read as I add</strong> switched on, a photo or
+      PDF you put on the form for a document is also read <strong>as you add it</strong>. It is off
+      unless you switch it on, or had it on with a Google key of your own, which earlier versions
+      asked for. Nothing is ever read in the background.</p>
+    <p>What is read goes to <strong>Google Gemini</strong> through the developer's server, which
+      does not keep it. This is a paid service, so Google does not use it to improve its products.
+      See <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The server
+      counts how many reads and questions each account makes in a month. When the monthly limit is
+      used up, or Gemini cannot answer, the picture or PDF goes to <a
+      href="https://ocr.space/privacypolicy">OCR.space</a> instead.</p>
 
-    <h3>2. Ask your wallet — off by default</h3>
-    <p>Also requires your own Google Gemini API key. When you ask a question, DigiVault sends
-      <strong>a text summary of your wallet — never an image</strong>. Before it is sent:</p>
+    <h3>2. Asking DigiVault AI</h3>
+    <p>Most questions typed in Search are answered on your device, and nothing is sent. For one
+      that cannot be, you can tap <strong>Ask DigiVault AI</strong>. DigiVault then sends Google
+      Gemini, in the same way as above, <strong>a text summary of your wallet, never an
+      image</strong>. Before it is sent:</p>
     <ul>
       <li>CVVs are removed entirely.</li>
       <li>Card, Aadhaar, PAN, passport and voter numbers are cut to their last four digits.</li>
     </ul>
-    <p>The screen shows you exactly what would be sent, in full, before you ask anything.</p>
+    <p>The screen can show you exactly what would be sent, in full, before you ask.</p>
+    <p>Under <strong>What do I need to bring?</strong>, describing an errand sends only your
+      description and the list of document types DigiVault knows, nothing of your wallet.</p>
 
     <h3>3. Your account and sync: always on</h3>
     <p>You need to be signed in to use DigiVault, and while you are, your wallet is kept in step
@@ -273,8 +267,8 @@
 
     <h2>Your control</h2>
     <ul>
-      <li>Nothing is read by Google Gemini unless you ask, or have added a key of your own, and
-        reading documents as you add them can be switched off.</li>
+      <li>Nothing is read by Google Gemini unless you ask, or have <strong>Read as I
+        add</strong> on, which can be switched off at any time.</li>
       <li><strong>Settings → Account &amp; backup → Export to a file</strong> gives you everything
         in one file, at any time.</li>
       <li>Deleting a document moves it to the Archive for 30 days, then removes it and its
